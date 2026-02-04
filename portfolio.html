@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Découvrez mes réalisations en couture : robes, créations sur mesure, retouches et tenues professionnelles">
+    <title>Portfolio - Farida's Fashion</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h1><a href="index.html">Farida's Fashion</a></h1>
+            </div>
+            <button class="nav-toggle" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="about.html">À Propos</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="portfolio.html" class="active">Portfolio</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Mon Portfolio</h1>
+            <p>Découvrez une sélection de mes créations récentes</p>
+        </div>
+    </section>
+
+    <!-- Filter Section -->
+    <section class="portfolio-filter">
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">Toutes</button>
+                <button class="filter-btn" data-filter="mariage">Mariée</button>
+                <button class="filter-btn" data-filter="soiree">Soirée</button>
+                <button class="filter-btn" data-filter="mesure">Sur Mesure</button>
+                <button class="filter-btn" data-filter="professionnel">Professionnel</button>
+                <button class="filter-btn" data-filter="traditionnel">Traditionnel</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Gallery -->
+    <section class="portfolio-gallery">
+        <div class="container">
+            <div class="gallery-grid">
+                <!-- Item 1 -->
+                <div class="gallery-item" data-category="mariage">
+                    <img src="images/portfolio-mariage-1.jpg" alt="Robe de mariée élégante" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h3>Robe de Mariée Classique</h3>
+                            <p>Satin et dentelle • Train cathédrale</p>
+                            <button class="btn-view" data-image="images/portfolio-mariage-1.jpg">Voir</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="gallery-item" data-category="soiree">
+                    <img src="images/portfolio-soiree-1.jpg" alt="Robe de soirée" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h3>Robe de Soirée</h3>
+                            <p>Velours bordeaux • Dos nu</p>
+                            <button class="btn-view" data-image="images/portfolio-soiree-1.jpg">Voir</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="gallery-item" data-category="mesure">
+                    <img src="images/portfolio-mesure-1.jpg" alt="Création sur mesure" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h3>Ensemble Sur Mesure</h3>
+                            <p>Lin blanc • Coupe moderne</p>
+                            <button class="btn-view" data-image="images/portfolio-mesure-1.jpg">Voir</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 4 -->
+                <div class="gallery-item" data-category="professionnel">
+                    <img src="images/portfolio-professionnel-1.jpg" alt="Tailleur professionnel" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h3>Tailleur Professionnel</h3>
+                            <p>Laine bleu marine • Coupe cintrée</p>
+                            <button class="btn-view" data-image="images/portfolio-professionnel-1.jpg">Voir</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 5 -->
+                <div class="gallery-item" data-category="traditionnel">
+                    <img src="images/portfolio-traditionnel-1.jpg" alt="Tenue traditionnelle" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h3>Tenue Traditionnelle</h3>
+                            <p>Wax imprimé • Broderies dorées</p>
+                            <button class="btn-view" data-image="images/portfolio-traditionnel-1.jpg">Voir</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 6 -->
+                <div class="gallery-item" data-category="mariage">
+                    <img src="images/portfolio-mariage-2.jpg" alt="Robe de mariée bohème" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h3>Robe de Mariée Bohème</h3>
+                            <p>Mousseline • Dentelle macramé</p>
+                            <button class="btn-view" data-image="images/portfolio-mariage-2.jpg">Voir</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 7 -->
+                <div class="gallery-item" data-category="soiree">
+                    <img src="images/portfolio-soiree-2.jpg" alt="Robe cocktail" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h3>Robe Cocktail</h3>
+                            <p>Sequins • Coupe ajustée</p>
+                            <button class="btn-view" data-image="images/portfolio-soiree-2.jpg">Voir</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 8 -->
+                <div class="gallery-item" data-category="mesure">
+                    <img src="images/portfolio-mesure-2.jpg" alt="Robe d'été sur mesure" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h3>Robe d'Été</h3>
+                            <p>Coton fleuri • Coupe trapèze</p>
+                            <button class="btn-view" data-image="images/portfolio-mesure-2.jpg">Voir</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 9 -->
+                <div class="gallery-item" data-category="professionnel">
+                    <img src="images/portfolio-professionnel-2.jpg" alt="Chemisier professionnel" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h3>Chemisier Élégant</h3>
+                            <p>Soie ivoire • Col lavallière</p>
+                            <button class="btn-view" data-image="images/portfolio-professionnel-2.jpg">Voir</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 10 -->
+                <div class="gallery-item" data-category="traditionnel">
+                    <img src="images/portfolio-traditionnel-2.jpg" alt="Boubou traditionnel" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h3>Boubou Élégant</h3>
+                            <p>Bazin riche • Broderies perlées</p>
+                            <button class="btn-view" data-image="images/portfolio-traditionnel-2.jpg">Voir</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 11 -->
+                <div class="gallery-item" data-category="mariage">
+                    <img src="images/portfolio-mariage-3.jpg" alt="Robe de mariée sirène" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h3>Robe Sirène</h3>
+                            <p>Satin duchesse • Perles fines</p>
+                            <button class="btn-view" data-image="images/portfolio-mariage-3.jpg">Voir</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 12 -->
+                <div class="gallery-item" data-category="soiree">
+                    <img src="images/portfolio-soiree-3.jpg" alt="Robe longue de soirée" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h3>Robe Longue Émeraude</h3>
+                            <p>Soie fluide • Fente latérale</p>
+                            <button class="btn-view" data-image="images/portfolio-soiree-3.jpg">Voir</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal pour afficher l'image en grand -->
+    <div id="imageModal" class="modal">
+        <span class="modal-close">&times;</span>
+        <img class="modal-content" id="modalImage" alt="Agrandissement">
+        <div id="modalCaption"></div>
+    </div>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title">Retours Clients</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    <p>"Ma robe de mariée était absolument magnifique ! Exactement ce que j'avais imaginé. Le travail est impeccable et l'attention aux détails remarquable."</p>
+                    <div class="testimonial-author">- Fatou K.</div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    <p>"Un vrai talent ! Les retouches sont toujours parfaites et elle a su transformer ma vieille robe en une pièce moderne que je porte tout le temps."</p>
+                    <div class="testimonial-author">- Aminata D.</div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    <p>"Professionnelle, à l'écoute et créative. Mes tenues professionnelles sont élégantes et confortables. Je recommande vivement !"</p>
+                    <div class="testimonial-author">- Koffi M.</div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    <p>"Elle a réalisé toutes les tenues traditionnelles pour mon mariage. Un travail extraordinaire qui a impressionné tous nos invités !"</p>
+                    <div class="testimonial-author">- Yawa S.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta">
+        <div class="container">
+            <h2>Inspiré par mes créations ?</h2>
+            <p>Discutons de votre projet et créons ensemble quelque chose d'unique</p>
+            <a href="contact.html" class="btn btn-primary">Démarrer mon Projet</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Farida's Fashion</h3>
+                    <p>Créations sur mesure avec passion et professionnalisme</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="about.html">À Propos</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>📞 Téléphone : +228 XX XX XX XX</p>
+                    <p>📧 Email : contact@exemple.com</p>
+                    <p>💬 WhatsApp : Disponible</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Farida's Fashion. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

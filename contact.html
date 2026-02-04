@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contactez-moi pour vos projets de couture sur mesure - Devis gratuit et rapide">
+    <title>Contact - Farida's Fashion</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h1><a href="index.html">Farida's Fashion</a></h1>
+            </div>
+            <button class="nav-toggle" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="about.html">À Propos</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Contactez-Moi</h1>
+            <p>Je serai ravie de discuter de votre projet</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Informations de contact -->
+                <div class="contact-info">
+                    <h2>Mes Coordonnées</h2>
+                    <p class="contact-intro">N'hésitez pas à me contacter par le moyen qui vous convient le mieux. Je réponds généralement dans les 24 heures.</p>
+
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <div class="contact-icon">📞</div>
+                            <div class="contact-details">
+                                <h3>Téléphone</h3>
+                                <p><a href="tel:+22898031966">+228 98 03 19 66</a></p>
+                                <span class="contact-hours">Lun-Sam : 9h-18h</span>
+                            </div>
+                        </div>
+
+                        <div class="contact-method whatsapp-highlight">
+                            <div class="contact-icon">💬</div>
+                            <div class="contact-details">
+                                <h3>WhatsApp</h3>
+                                <p>Message rapide et pratique</p>
+                                <a href="https://wa.me/22898031966?text=Bonjour%2C%20je%20souhaite%20des%20informations%20sur%20vos%20services%20de%20couture" class="btn-whatsapp" target="_blank">
+                                    Discuter sur WhatsApp
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="contact-method">
+                            <div class="contact-icon">📧</div>
+                            <div class="contact-details">
+                                <h3>Email</h3>
+                                <p><a href="mailto:contact@exemple.com">contact@exemple.com</a></p>
+                                <span class="contact-hours">Réponse sous 24h</span>
+                            </div>
+                        </div>
+
+                        <div class="contact-method">
+                            <div class="contact-icon">📍</div>
+                            <div class="contact-details">
+                                <h3>Atelier</h3>
+                                <p>Lomé, Togo</p>
+                                <span class="contact-hours">Sur rendez-vous uniquement</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-hours-info">
+                        <h3>Horaires d'Ouverture</h3>
+                        <ul>
+                            <li><strong>Lundi - Vendredi :</strong> 9h00 - 18h00</li>
+                            <li><strong>Samedi :</strong> 09h00 - 14h00</li>
+                            <li><strong>Dimanche :</strong> Fermé</li>
+                        </ul>
+                        <p class="note">* Les rendez-vous en dehors de ces horaires sont possibles sur demande</p>
+                    </div>
+                </div>
+
+                <!-- Formulaire de contact -->
+                <div class="contact-form-wrapper">
+                    <h2>Envoyez-moi un Message</h2>
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Nom complet *</label>
+                            <input type="text" id="name" name="name" required placeholder="Votre nom et prénom">
+                            <span class="error-message" id="nameError"></span>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">Email *</label>
+                                <input type="email" id="email" name="email" required placeholder="votre@email.com">
+                                <span class="error-message" id="emailError"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="phone">Téléphone *</label>
+                                <input type="tel" id="phone" name="phone" required placeholder="+228 XX XX XX XX">
+                                <span class="error-message" id="phoneError"></span>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="service">Type de service *</label>
+                            <select id="service" name="service" required>
+                                <option value="">-- Sélectionnez un service --</option>
+                                <option value="creation">Création sur mesure</option>
+                                <option value="mariage">Robe de mariée</option>
+                                <option value="retouches">Retouches</option>
+                                <option value="professionnel">Tenue professionnelle</option>
+                                <option value="traditionnel">Vêtement traditionnel</option>
+                                <option value="autre">Autre</option>
+                            </select>
+                            <span class="error-message" id="serviceError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="budget">Budget indicatif (optionnel)</label>
+                            <select id="budget" name="budget">
+                                <option value="">-- Sélectionnez une fourchette --</option>
+                                <option value="moins-10000">Moins de 10 000 FCFA</option>
+                                <option value="10000-30000">10 000 - 30 000 FCFA</option>
+                                <option value="30000-50000">30 000 - 50 000 FCFA</option>
+                                <option value="50000-100000">50 000 - 100 000 FCFA</option>
+                                <option value="plus-100000">Plus de 100 000 FCFA</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Votre message *</label>
+                            <textarea id="message" name="message" required rows="6" placeholder="Décrivez votre projet en détail : type de vêtement souhaité, délais, préférences de style, etc."></textarea>
+                            <span class="error-message" id="messageError"></span>
+                        </div>
+
+                        <div class="form-group checkbox-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="consent" name="consent" required>
+                                <span>J'accepte que mes données soient utilisées pour répondre à ma demande *</span>
+                            </label>
+                            <span class="error-message" id="consentError"></span>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-submit">
+                            <span class="btn-text">Envoyer le Message</span>
+                            <span class="btn-loading" style="display: none;">Envoi en cours...</span>
+                        </button>
+
+                        <div class="form-message" id="formMessage"></div>
+                    </form>
+
+                    <div class="form-alternative">
+                        <p>Ou contactez-moi directement via WhatsApp pour une réponse plus rapide :</p>
+                        <a href="https://wa.me/22800000000?text=Bonjour%2C%20je%20souhaite%20des%20informations%20sur%20vos%20services%20de%20couture" class="btn-whatsapp-alt" target="_blank">
+                            💬 Ouvrir WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Rapide -->
+    <section class="quick-faq">
+        <div class="container">
+            <h2 class="section-title">Questions Rapides</h2>
+            <div class="quick-faq-grid">
+                <div class="quick-faq-item">
+                    <h3>⏱️ Délais de réponse</h3>
+                    <p>Je réponds généralement dans les 24 heures, souvent plus rapidement sur WhatsApp.</p>
+                </div>
+                <div class="quick-faq-item">
+                    <h3>💰 Devis gratuit</h3>
+                    <p>Tous mes devis sont gratuits et sans engagement. N'hésitez pas à demander !</p>
+                </div>
+                <div class="quick-faq-item">
+                    <h3>📅 Rendez-vous</h3>
+                    <p>Les rendez-vous à l'atelier se font sur réservation pour vous garantir un accueil personnalisé.</p>
+                </div>
+                <div class="quick-faq-item">
+                    <h3>🎁 Première consultation</h3>
+                    <p>La première consultation est gratuite pour discuter de votre projet en détail.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section (Optionnel) -->
+    <section class="map-section">
+        <div class="container">
+            <h2 class="section-title">Localisation</h2>
+            <div class="map-wrapper">
+                <!-- Vous pouvez intégrer Google Maps ici -->
+                <div class="map-placeholder">
+                    <p>📍 Atelier situé à Lomé, Togo</p>
+                    <p>L'adresse exacte vous sera communiquée lors de la prise de rendez-vous</p>
+                    <!-- Pour intégrer une vraie carte Google Maps :
+                    <iframe src="VOTRE_LIEN_GOOGLE_MAPS" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                    -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Farida's Fashion</h3>
+                    <p>Créations sur mesure avec passion et professionnalisme</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="about.html">À Propos</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>📞 Téléphone : +228 XX XX XX XX</p>
+                    <p>📧 Email : contact@exemple.com</p>
+                    <p>💬 WhatsApp : Disponible</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Farida's Fashion. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
